@@ -4,11 +4,11 @@ import {useState} from "react";
 import './../styles/App.css';
 
 const App = () => {
+  const [count,setCount] = useState(0);
   return (
-    const [count,setCount] = useState(0);
     <div>
         <p>Button clicked {count} times</p>
-        <button onClick="{() => setCount(count+1)}">Click me</button>
+        <button onClick={() => setCount(count+1)}>Click me</button>
     </div>
   )
 }
